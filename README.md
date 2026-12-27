@@ -71,3 +71,7 @@ python build.py
 ```
 
 `dist/` then holds `SteamGlass-<version>-win64.zip` (the helper plus the theme it loads, in `skin/`) and `SteamGlassUpdater.exe`. Bump `__version__` in `steamglass.pyw`, build, and attach both files to a GitHub release tagged `v<version>`; the updater installs the release marked latest.
+
+## License
+
+Steam Glass's own code is under the [MIT License](LICENSE). That doesn't cover the level data in `levels/`: Nullscapes belongs to Kiba and Eternal Night to xEl3cTr0, and it's included here with credit to them. Geometry Dash's art and the songs aren't in this repository.
